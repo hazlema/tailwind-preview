@@ -1,0 +1,3 @@
+*.vsix
+/AGENTS.md
+/node_modules

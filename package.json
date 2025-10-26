@@ -1,0 +1,48 @@
+{
+    "name": "tailwind-preview",
+    "publisher": "Frosty",
+    "displayName": "Preview a file with tailwind",
+    "description": "A simple VS Code extension to preview HTML files with Tailwind CSS",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onCommand:tailwindPreview.openPreview"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "tailwindPreview.openPreview",
+                "title": "Open Tailwind Preview",
+                "icon": "$(eye)"
+            }
+        ],
+        "menus": {
+            "editor/title": [
+                {
+                    "command": "tailwindPreview.openPreview",
+                    "when": "editorLangId == html",
+                    "group": "navigation"
+                }
+            ]
+        }
+    },
+    "scripts": {
+        "lint": "eslint .",
+        "pretest": "npm run lint",
+        "test": "node ./test/runTest.js",
+		"package": "vsce package",
+		"remove": "code --uninstall-extension tailwind-preview-0.0.1.vsix",
+		"install": "code --install-extension tailwind-preview-0.0.1.vsix"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.74.0",
+        "@types/node": "^16.11.7",
+        "eslint": "^8.28.0"
+    }
+}
