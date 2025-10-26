@@ -2,6 +2,8 @@
 
 Tailwind Preview is a VS Code helper that renders the HTML you are editing inside a live Webview panel with Tailwind preloaded. It is designed for quick experiments with HTML fragments, Tailwind utility classes, or full HTML documents.
 
+![alt text](gfx/screen.png)
+
 ## Features
 - One-click preview for any `*.html` editor via the `Tailwind Preview: Open Tailwind Preview` command.
 - Automatically wraps HTML fragments with a full document shell plus the Tailwind CDN script.
